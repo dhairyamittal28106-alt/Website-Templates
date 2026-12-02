@@ -54,14 +54,19 @@ Open <http://127.0.0.1:8000>. Stop the server with `Ctrl+C`.
 - Embedded CSS artwork, styles, and scripts for offline use.
 - Section navigation and expandable FAQ content.
 - Inquiry dialogs with required fields and email-format validation.
-- A downloadable text brief identifying the selected design style.
+- WhatsApp and email inquiry options with prefilled project details and selected design style.
 - Keyboard focus styles and reduced-motion CSS support.
 
 ## Inquiry flow
 
-Select **Choose this style** (or the main inquiry button), enter project details, then choose **Download my inquiry**. The browser creates `website-inquiry.txt`, which the customer can share with the designer.
+Select **Choose this style** (or the main inquiry button), enter project details, then choose **Enquire on WhatsApp** or **Email me**. Both options prefill the selected style, name, email address, and project description.
 
-This is a local demonstration: submissions are **not emailed, stored on a server, or sent to a CRM**. Add a backend or form service before using it for online lead collection. All brands, projects, and marketing copy are illustrative.
+- **WhatsApp:** opens a conversation with **+91 9872428500**.
+- **Email:** opens a draft addressed to **dhairyamittal28106@gmail.com**, with a subject identifying the selected style.
+
+The customer reviews and sends the message in WhatsApp or their email app. WhatsApp requires internet access; the email option requires a configured email handler.
+
+The website does not send messages automatically or store inquiry submissions. The contact options hand off to WhatsApp or an email app; no form backend is required. All brands, projects, and marketing copy are illustrative.
 
 ## Customize a template
 
@@ -82,7 +87,7 @@ Open the relevant HTML file in a text editor:
 
 4. Adjust the template-specific CSS following the shared base rules. Some artwork and effects use their own literal colour values.
 5. Replace concept illustrations with client assets where appropriate.
-6. Connect the inquiry flow to the real contact process if needed.
+6. To change the recipient, update the WhatsApp number in the `wa.me` URL and the email address in the `mailto:` URL inside each template script.
 7. Check desktop and phone layouts, keyboard navigation, contrast, and form behaviour after changes.
 
 Changes to one HTML file do not propagate to other templates. This is intentional so each demo can be shared and customized independently.
